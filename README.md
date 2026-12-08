@@ -3,9 +3,9 @@
 A portfolio-ready automation framework built with **Playwright + TypeScript**.  
 It demonstrates UI testing, API testing, Page Object Model, cross-browser execution, reporting, trace collection, and GitHub Actions CI.
 
-## Why this project is portfolio-worthy
+## this project
 
-This is not a tiny “hello world” test repo. It shows practical QA engineering skills:
+T It shows 
 
 - End-to-end UI testing using Playwright Test
 - Page Object Model for maintainable selectors and flows
@@ -51,67 +51,3 @@ API tests use [JSONPlaceholder](https://jsonplaceholder.typicode.com), a public 
 └── tsconfig.json
 ```
 
-## Getting started
-
-```bash
-npm install
-npx playwright install
-npm test
-```
-
-## Useful commands
-
-```bash
-npm run test          # Run all tests
-npm run test:smoke    # Run smoke tests
-npm run test:api      # Run API tests only
-npm run test:headed   # Run browser in headed mode
-npm run test:ui       # Open Playwright UI mode
-npm run report        # Open latest HTML report
-npm run typecheck     # Run TypeScript checks
-```
-
-## Example test coverage
-
-### UI
-
-- Valid user login
-- Locked user login error
-- Add product to cart
-- Start checkout
-- Product sorting validation
-
-### API
-
-- Validate GET response schema
-- Validate POST response status and body
-
-## GitHub Actions
-
-The workflow runs on every push and pull request to `main` or `master`:
-
-1. Install Node.js
-2. Install dependencies
-3. Install Playwright browsers
-4. Run TypeScript checks
-5. Run Playwright tests
-6. Upload the HTML report as an artifact
-
-## Portfolio talking points
-
-Use these points in interviews:
-
-- “I structured tests using Page Object Model so UI selector changes stay in one place.”
-- “I added API checks to show that the framework can test beyond the browser.”
-- “I configured CI with GitHub Actions to run tests automatically on pull requests.”
-- “I enabled traces, screenshots, and videos to support debugging failed tests.”
-- “I used strict TypeScript to improve maintainability and reduce runtime mistakes.”
-
-## Next improvements
-
-- Add Allure reporting
-- Add environment-specific config
-- Add test data from JSON files
-- Add visual regression testing
-- Add accessibility checks with axe-core
-- Publish Playwright HTML report to GitHub Pages
